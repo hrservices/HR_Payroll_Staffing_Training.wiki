@@ -32,4 +32,4 @@ A leader who is self-aware of both his/her strengths and weaknesses is a leader 
 
 Your company can benefit a lot from innovations in leadership coaching. Once you become one of the executives, you might find it difficult not to have someone to assist you. Even if you already have a high position in the company, it doesn’t mean that you should stop growing.
 
-However, unlike your subordinates, you will need to have a special kind of [leadership training](https://pcsprostaff.com/services/leadership-training-california/) because you are handling people. With leadership coaching like [PCS](https://pcsprostaff.com/services/leadership-training-california/), you will be well guided with the things that you can do for your team and your company.
+However, unlike your subordinates, you will need to have a special kind of [leadership training](https://pcsprostaff.com/services/leadership-training-california/) because you are handling people. With leadership coaching like [PCS](https://pcsprostaff.com/), you will be well guided with the things that you can do for your team and your company.
